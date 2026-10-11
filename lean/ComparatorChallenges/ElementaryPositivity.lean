@@ -55,18 +55,9 @@ structure PermutationWitness where
 end NaturalUnitIntervalGraph
 end ElementaryPositivity
 
-def elementaryPositivityWitness (n : ℕ)
+theorem elementaryPositivityWitness_nonempty (n : ℕ)
     (G : ElementaryPositivity.NaturalUnitIntervalGraph n) :
-    G.PermutationWitness := by
-  sorry
-
-theorem elementaryPositivityExpansion (n : ℕ)
-    (G : ElementaryPositivity.NaturalUnitIntervalGraph n) (r : ℕ) :
-    G.chromatic r =
-      ∑ σ : {σ : Equiv.Perm (Fin n) // G.Nondescent σ},
-        MvPolynomial.C (Polynomial.X ^ G.graphInversions σ.val) *
-          MvPolynomial.esymmPart (Fin r) (Polynomial ℕ)
-            ((elementaryPositivityWitness n G).theta σ) := by
+    Nonempty G.PermutationWitness := by
   sorry
 
 end OAI

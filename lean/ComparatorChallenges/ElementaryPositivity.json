@@ -2,11 +2,9 @@
   "challenge_module": "ComparatorChallenges.ElementaryPositivity",
   "solution_module": "OAI.Combinatorics.Chromatic.Main",
   "theorem_names": [
-    "OAI.elementaryPositivityExpansion"
+    "OAI.elementaryPositivityWitness_nonempty"
   ],
-  "definition_names": [
-    "OAI.elementaryPositivityWitness"
-  ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",
