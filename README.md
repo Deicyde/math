@@ -5,6 +5,7 @@ This is a mirror of [OpenAI's math repository](https://github.com/openai/math) t
 ## Changes from OpenAI's repo
 
 1. [#6](https://github.com/Deicyde/math/pull/6): give ElementaryPositivity a theorem target with no definition hole. It is the only challenge that still has one in OpenAI's version.
+2. Pin the instances that the solution uses in TruncatedVojta, UnboundedVojta, EffectiveVojta and MinimalFourTermException, so that Lean generates the same auxiliary proofs on both sides. MinimalFourTermException also states two small helper lemmas separately, as the solution does. A constant-by-constant comparison with [Andrew Sutherland's exports](https://math.mit.edu/~drew/vojta/) of the solutions finds no differences left. A full Comparator run with these changes is still to be done.
 
 ## Dropped, because OpenAI's version has its own fix
 
