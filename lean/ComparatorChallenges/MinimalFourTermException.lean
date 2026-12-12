@@ -68,6 +68,11 @@ namespace Effective
 -- Match the characteristic-zero instance used by the coefficient decoder.
 local instance (priority := 2000) realCharZero : CharZero ℝ := inferInstance
 
+theorem realAlgebraicFieldSubsemiring : SubsemiringClass (IntermediateField ℚ ℝ) ℝ :=
+  inferInstance
+
+attribute [local instance 2000] realAlgebraicFieldSubsemiring
+
 open scoped Classical
 
 /-- Numerator and denominator of a rational number. A zero denominator decodes to zero. -/
@@ -95,18 +100,21 @@ def decodeAlg (z : AlgCode) : algebraicClosure ℚ ℝ :=
     h.exists.choose
   else 0
 
+attribute [local instance high] NormedField.toNormedCommRing in
 open Polynomial in
+theorem I_mem_qbar : Complex.I ∈ qbar := by
+  apply mem_algebraicClosure_iff.mpr
+  refine ⟨X ^ 2 + 1, ?_, ?_⟩
+  · intro h
+    simpa using congrArg (eval (0 : ℚ)) h
+  · simp
+
+attribute [local instance high] NormedField.toNormedCommRing Real.normedCommRing in
 def mkAlgComplex (x y : algebraicClosure ℚ ℝ) : qbar :=
   ⟨⟨x, y⟩, by
     have h (z : algebraicClosure ℚ ℝ) : ((z : ℝ) : ℂ) ∈ qbar :=
       mem_algebraicClosure_iff.mpr
         ((mem_algebraicClosure_iff.mp z.property).isIntegral.map Complex.ofRealAm).isAlgebraic
-    have I_mem_qbar : Complex.I ∈ qbar := by
-      apply mem_algebraicClosure_iff.mpr
-      refine ⟨X ^ 2 + 1, ?_, ?_⟩
-      · intro h
-        simpa using congrArg (eval (0 : ℚ)) h
-      · simp
     rw [Complex.mk_eq_add_mul_I]
     exact qbar.add_mem (h x) (qbar.mul_mem (h y) I_mem_qbar)⟩
 
@@ -177,6 +185,7 @@ variable (s : Curve)
 
 def ideal : Ideal Poly := Ideal.span {s.poly}
 
+attribute [local instance high] instIsDomain in
 instance : s.ideal.IsPrime := by
   let _ : IsPrincipalIdealRing K := DivisionSemiring.isPrincipalIdealRing K
   exact (Ideal.span_singleton_prime s.valid.irr.ne_zero).mpr s.valid.irr.prime
@@ -231,6 +240,7 @@ variable {F}
 def deg : Divisor F →+ ℤ :=
   Finsupp.liftAddHom fun _ => AddMonoidHom.id _
 
+attribute [local instance high] instIsDomain in
 /-- Riemann space. -/
 def space (D : Divisor F) : Submodule K F where
   carrier := {x | x = 0 ∨ ∀ P, -D P ≤ P.ord x}
