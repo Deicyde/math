@@ -1,53 +1,28 @@
-# Readme
+# OpenAI math: Comparator fixes
 
-This repository contains mathematical manuscripts and supporting proof artifacts produced by an unnamed internal OpenAI model. 
+This fork mirrors [OpenAI’s math repository](https://github.com/openai/math) at [`0a7d702`](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1), with the Comparator changes below. The original work on definition holes followed [issues raised by Alex Meiburg](https://x.com/Timeroot/status/2108437139742691827). See the [upstream README](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/README.md) for the manuscripts and formalizations.
 
-As part of model development, we evaluate our models on open research problems. We expanded these evaluations after performance on our existing mathematical evaluations saturated. Some outputs build upon earlier results produced by the models.
+## Changes from upstream
 
-This collection includes results at different stages of verification. Not all have accompanying Lean formalizations. We will continue to update this repository with Lean formalizations as we obtain them. 
+1. **ElementaryPositivity** ([#6](https://github.com/Deicyde/math/pull/6)): Check `elementaryPositivityWitness_nonempty` instead of asking the solution to fill in a witness definition. The solution still contains the original witness and expansion theorem.
+2. **TruncatedVojta**: Match the solution’s local instance priorities when defining order in the model lattice.
+3. **UnboundedVojta**: Apply the same model-lattice instance fix to the unbounded-degree challenge.
+4. **EffectiveVojta**: Match the solution’s local instances in `Generator.height`, `Generator.Realizes`, and `Graph` so Lean elaborates the auxiliary proofs the same way.
+5. **MinimalFourTermException**: Give the subsemiring instance and the proof that `Complex.I` is algebraic explicit names, and align the local normed-ring and domain instances with the solution.
 
-Some of the unformalized results could have issues. We will endeavor to fix any such issues quickly.
-We are also exploring community-hosted repositories for these materials. 
+The [Vojta patch](https://github.com/Deicyde/math/commit/c135f874a561bef035f95cda0fea79e3eb2d66d2) leaves the theorem targets, definition lists, and permitted axioms unchanged. The declarations were previously compared with [Andrew Sutherland’s exports](https://math.mit.edu/~drew/vojta/).
 
-In our view, these manuscripts are best understood as a form of raw research data, rather than polished academic papers. We defer to the math community completely on matters of credit, precedence, and concurrent work.
+## Fixes now in upstream
 
-## Navigating the collection
+These earlier fork patches are not replayed. Upstream incorporated its own fixes in [`42907c9`](https://github.com/openai/math/commit/42907c9e999cc00d6abe7a50bfc1023250edd1b9).
 
-The current catalogue contains 748 manuscripts organized into 379 families. A family groups related papers, which may include a principal result, companion arguments, consequences, or alternative proofs. Each family is classified by mathematical discipline.
+- **Definition holes** ([#1](https://github.com/Deicyde/math/pull/1)): Upstream cleared `definition_names` for Brenier, DefocusingNLS, EuclideanFiveColor, KServer, LogspaceEquality, Naimark, OccupiedOverlap, Rokhlin, and SpinAngle. The remaining case, ElementaryPositivity, is handled above.
+- **OccupiedOverlap** ([#2](https://github.com/Deicyde/math/pull/2)): Upstream uses matching casts for the endpoint on both sides of the challenge.
+- **SpinAngle** ([#3](https://github.com/Deicyde/math/pull/3)): Upstream gives the row definitions matching universe names.
+- **DefocusingNLS** ([#7](https://github.com/Deicyde/math/pull/7)): Upstream uses the same conditional Sobolev product in the challenge and solution, without a definition hole.
 
-- Start with the [overview](overview.pdf) for descriptions of the families.
-- Use the [manuscript map](CONTENTS.md) to find individual papers and their supporting materials.
-- The [`preprints/`](preprints/) directory contains PDFs, source files, and manuscript-specific citation and build instructions.
-- The [Lean library](lean/README.md) and [formalization catalogue](lean/formalization.yaml) describe the available formal proofs, their associated papers, and verification configurations. See the [Comparator instructions](lean/ComparatorChallenges/README.md) for additional checking instructions. The repository has ~42% top-line results formalized.
-- Updates to the repo are described in the [history](history.md).
+## Verification
 
-### Reasoning summaries
+All four Vojta configs (eight theorem targets) and the hole-free ElementaryPositivity check passed Lean **4.36.0**’s `lake comparator`. No other challenges were rerun for this update.
 
-We are also releasing abridged summaries of the model's reasoning, covering the following results:
-
-| Family | Subject |
-|---|---|
-| 007 | [Ordinary two-point correlations of multiplicative functions](reasoning_traces/ordinary-two-point-correlations.pdf) |
-| 017 | [The irrationality exponent of π](reasoning_traces/irrationality-exponent-of-pi.pdf) |
-| 087 | [Symmetric and general Mahler conjectures](reasoning_traces/symmetric-and-general-mahler-conjectures.pdf) |
-| 102 | [Ordinary NP-hardness at the basic semidefinite threshold](reasoning_traces/basic-semidefinite-threshold-np-hardness.pdf) |
-| 159 | [Quasipolynomial bounds for arithmetic progressions](reasoning_traces/quasipolynomial-arithmetic-progressions.pdf) |
-| 197 | [Kaplansky's direct-finiteness conjecture in characteristic two](reasoning_traces/kaplansky-direct-finiteness-characteristic-two.pdf) |
-| 221 | [The Mézard–Parisi formula for diluted spin glasses](reasoning_traces/mezard-parisi-formula.pdf) |
-| 271 | [Spontaneous magnetization in the quantum Heisenberg ferromagnet](reasoning_traces/spontaneous-magnetization-quantum-heisenberg-ferromagnet.pdf) |
-| 287 | [Isomorphism of free group factors](reasoning_traces/free-group-factor-isomorphism.pdf) |
-| 362 | [The three-dimensional relativistic Vlasov–Maxwell system](reasoning_traces/relativistic-vlasov-maxwell.pdf) |
-
-
-## How the results were produced
-
-The vast majority of results were obtained with the same procedure using an unreleased internal OpenAI model. On average, each result used three hours of ChatGPT Pro thinking compute with that model. Over the course of the evaluation, the model was posed approximately 4,000 problems. Aggregating the output into result families and manuscripts and requiring an appropriate level of significance led to the catalog outlined above.
-
-Exceptions to this fixed procedure include work on a zero-free region for the Riemann zeta function and proof of the Hodge Conjecture for CM abelian varieties. Additionally, the writeup for the Re(s) > 11/12 zero-free region for the Riemann zeta function was human edited for readability. 
-
-
-## Versions and citations
-
-We will preserve the public release history of this collection. Corrections and revisions will be recorded as new versions, with previously released versions remaining accessible. 
-
-To cite the individual manuscript, use the BibTeX block in its directory. 
+[Reproduce the checks](lean/ComparatorExport/README.md). The workflow builds and exports with upstream’s pinned Lean **4.34.1** and Mathlib `d13f23b7`, then checks the fresh exports with v4.36.0. This is not a port of the source library to v4.36.
