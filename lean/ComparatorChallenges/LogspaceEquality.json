@@ -4,6 +4,7 @@
   "theorem_names": [
     "OAI.ExactDerandomization.exact_logarithmic_space_derandomization"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

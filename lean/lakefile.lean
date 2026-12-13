@@ -1,4 +1,5 @@
 import Lake
+import Lake.Build.Library
 
 open System Lake DSL
 
@@ -68,6 +69,19 @@ require «formal-schemes» from git
 require «belyi» from git
   "https://github.com/lana-agents/belyi.git" @ "9ce4d3f793d3bc831f2fc7214b7dbad90ea012d8"
 
+require complexitylib from git
+  "https://github.com/cslib-community/complexitylib.git" @ "242879e6913ca3b29005f7c48536896983d2ad2f"
+require cslib from git
+  "https://github.com/leanprover/cslib" @ "254e30e6d4299c51323aaeaf5f51a4763b375d4a"
+require lemmata from git
+  "https://github.com/ZIB-IOL/lemmata.git" @ "a2dd430f283febd755a6ee6932d0b0fdabfb330c" / "lean"
+
+require HexBareiss from git
+  "https://github.com/leanprover/hex-bareiss.git" @ "fea7d537c14531b3a699530f5c7776f69f0ed9a9"
+
+require HexLLLMathlib from git
+  "https://github.com/leanprover/hex-lll-theory.git" @ "761108380d7bdae23181785d52703b4883388da1"
+
 -- Declare shared dependencies last: Lake resolves later requirements first.
 -- These pins override the older versions in the upstream packages' manifests.
 require PrimeNumberTheoremAnd from git
@@ -86,6 +100,10 @@ require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "d13f23b723b8a846827a245b89c10fc7d3f11612"
 
 @[default_target] lean_lib OAI
+
+lean_lib OAI.HyperbolicObstruction where globs := #[`OAI.HyperbolicObstruction.+]
+lean_lib OAI.Hierarchy where globs := #[`OAI.Hierarchy.+]
+lean_lib OAI.ThreeFlat where globs := #[`OAI.ThreeFlat.+]
 
 lean_lib OAI.Analysis where
   roots := #[`OAI.Analysis]
@@ -108,6 +126,32 @@ lean_lib OAI.Probability where
 lean_lib OAI.Combinatorics where
   roots := #[`OAI.Combinatorics]
   globs := #[`OAI.Combinatorics.+]
+-- Keep the preserved challenge sources under their original HodgeConjecture module names.
+lean_lib HodgeConjecture where
+  srcDir := "ComparatorChallenges/HodgeConjectureCMAbelianVarieties"
+  globs := #[.submodules `HodgeConjecture]
+
+-- Preserve the helper modules' original names when enumerating ComparatorChallenges.
+@[«library_facet»] def comparatorSourceModules : LibraryFacetDecl :=
+  .mk LeanLib.modulesFacet <|
+    mkFacetJobConfig (buildable := false) fun (lib : LeanLib) => do
+      let some builtin := initLibraryFacetConfigs.get? LeanLib.modulesFacet
+        | error "Missing built-in library module collector"
+      if lib.pkg.baseName != `OAI || lib.name != `ComparatorChallenges then
+        return ← builtin.run lib
+      let modules ← lib.getModuleArray
+      let globs := modules.filterMap fun mod =>
+        if (`ComparatorChallenges.HodgeConjectureCMAbelianVarieties.HodgeConjecture).isPrefixOf mod.name then
+          none
+        else
+          some (Glob.one mod.name)
+      let ordinary : LeanLib := { lib with config := { lib.config with globs } }
+      let ordinaryModules ← (← builtin.run ordinary).await
+      let some helpers := lib.pkg.findLeanLib? `HodgeConjecture
+        | error "Missing HodgeConjecture source-root configuration"
+      let helperModules ← (← builtin.run helpers).await
+      return Job.pure (ordinaryModules ++ helperModules)
+
 lean_lib ComparatorChallenges where globs := #[`ComparatorChallenges.+]
 lean_lib OAI.InformationTheory where
   roots := #[`OAI.InformationTheory]
@@ -292,7 +336,8 @@ post_update pkg do
 
   -- Preflight every dependency before changing any of them.
   let mut plans := #[]
-  for name in #[`«fixed-point-theorems», `PrimeNumberTheoremAnd, `Zeta3Irrational,
+  for name in #[`complexitylib, `cslib, `lemmata, `HexBareiss, `«fixed-point-theorems»,
+      `PrimeNumberTheoremAnd, `Zeta3Irrational,
       `«rellich-kondrachov», `carleson, `StrongPNT, `AbsorptionCutoff, `AINTLIB,
       `ClassFieldTheory, `«schoenflies-lean», `SphereEversion, `gromov] do
     let label := name.toString (escape := false)
@@ -302,7 +347,7 @@ post_update pkg do
       | error s!"Missing direct dependency declaration for {label}."
     let some (.git _ (some revision) _) := declaration.src?
       | error s!"{label} must be pinned to a Git commit."
-    let patchDirectory := dep.dir
+    let patchDirectory := if name == `lemmata then dep.dir / ".." else dep.dir
     let head ← patchGit patchDirectory #["rev-parse", "HEAD"]
     unless head.exitCode == 0 && head.stdout.trimAscii.toString == revision do
       error s!"{label}: expected commit {revision}, got {head.stdout}\n{head.stderr}"

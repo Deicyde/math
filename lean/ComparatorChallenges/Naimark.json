@@ -4,6 +4,7 @@
   "theorem_names": [
     "OAI.NaimarkZFC.main"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

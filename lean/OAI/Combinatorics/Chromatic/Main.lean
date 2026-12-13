@@ -37,6 +37,15 @@ theorem elementaryPositivityWitness_nonempty (n : ℕ)
     Nonempty G.PermutationWitness :=
   ⟨elementaryPositivityWitness n G⟩
 
+theorem elementaryPositivityExpansion (n : ℕ)
+    (G : ElementaryPositivity.NaturalUnitIntervalGraph n) (r : ℕ) :
+    G.chromatic r =
+      ∑ σ : {σ : Equiv.Perm (Fin n) // G.Nondescent σ},
+        MvPolynomial.C (Polynomial.X ^ G.graphInversions σ.val) *
+          MvPolynomial.esymmPart (Fin r) (Polynomial ℕ)
+            ((elementaryPositivityWitness n G).theta σ) :=
+  (elementaryPositivityWitness n G).expansion r
+
 end
 
 end OAI

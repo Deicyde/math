@@ -1,6 +1,6 @@
 # Mathematics manuscript collection
 
-**719 manuscripts covering 372 result families.**
+**748 manuscripts covering 379 result families.**
 
 [**Read the overview PDF**](overview.pdf).
 
@@ -70,7 +70,7 @@ We prove the two-primary Birch and Swinnerton-Dyer leading-term formula for ever
 <tbody><tr>
 <td>
 
-&emsp;[The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane $`\Re s\gt 7/8`$ ](preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf)
+&emsp;[The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re <i>s</i> &gt; 7/8](preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf)
 
 We prove that all finite-order Hecke <i>L</i>-functions over $`\mathbb Q(\sqrt{-3})`$ and all Dirichlet <i>L</i>-functions are zero-free in the half-plane $`\Re s\gt 7/8`$, with the principal pole at <i>s</i> = 1 allowed. In particular, the Riemann zeta function is zero-free in this half-plane, proving the quasi-Riemann hypothesis.
 
@@ -752,7 +752,7 @@ We prove Uchida's conjecture on open homomorphisms of Galois groups. Every conti
 <tbody><tr>
 <td>
 
-**032. The rational Hodge conjecture for CM abelian varieties.** Proves the rational Hodge conjecture for every complex CM abelian variety, in every dimension and codimension. Through Milne's theorems, this also gives the Tate conjecture for all abelian varieties over finite fields and the Hodge standard conjecture for abelian varieties in every characteristic.
+**032. The rational Hodge conjecture for CM abelian varieties.** Proves the rational Hodge conjecture for every complex CM abelian variety, in every dimension and codimension. Through Milne's theorems, this also gives the Tate conjecture for all abelian varieties over finite fields and the Hodge standard conjecture for abelian varieties in every characteristic. ([Lean](lean/docs/032.md))
 
 </td>
 </tr></tbody>
@@ -1960,7 +1960,16 @@ We prove the three-dimensional Bochner–Riesz conjecture in its strict-order fo
 <tbody><tr>
 <td>
 
-**079. Local smoothing in three dimensions.** Resolves Sogge's local smoothing conjecture for the Euclidean wave equation in three spatial dimensions. The estimate holds throughout the full strict range $`2\lt p\lt \infty`$, with Sobolev regularity above $`\max\{0,1-3/p\}`$. In particular, the critical <i>L</i><sup>3</sup> estimate holds with every positive Sobolev loss.
+**079. Local smoothing for the Euclidean wave equation.** Proves Sogge’s local smoothing conjecture in every spatial dimension $`n\ge2`$, with arbitrarily small loss above the sharp Sobolev threshold. The wave estimate yields the Bochner–Riesz conjecture and, for $`2\le p\lt\infty`$, maximal bounds for these means and sharp bounds for Stein’s square function. It also gives Fourier restriction throughout the interior of the conjectured range for the sphere, compact paraboloid, and truncated cone, and local smoothing for the Schrödinger equation. The Kakeya and Nikodym maximal conjectures follow. In particular, every Euclidean Kakeya set has full Hausdorff dimension. ([Lean](lean/docs/079.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Local smoothing for the Euclidean wave equation](preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf)
+
+We prove Sogge’s local smoothing conjecture for the Euclidean wave equation in every spatial dimension at least two. We deduce the Bochner–Riesz conjecture, maximal estimates for these means, and sharp bounds for Stein’s square function. We obtain Fourier restriction estimates for the sphere, the compact paraboloid, and the truncated cone throughout the interior of the conjectured range, as well as local smoothing for the Schrödinger equation. We also prove the Kakeya and Nikodym maximal conjectures. In particular, every Euclidean Kakeya set has full Hausdorff dimension.
 
 </td>
 </tr></tbody>
@@ -2692,7 +2701,7 @@ We prove that the complex border determinantal complexity of the $`m\times m`$ p
 <tbody><tr>
 <td>
 
-**109. Integer multiplication below $`n\log n`$.** Multiplies two <i>n</i>-bit integers exactly at every input length in deterministic worst-case time $`O(n(\log n)^{1-\kappa})`$, with $`\kappa=2^{-182}`$, on one fixed finite-alphabet Turing machine with finitely many one-dimensional tapes. This disproves the Schönhage–Strassen $`n\log n`$ optimality conjecture in the ordinary multitape bit model.
+**109. Integer multiplication below $`n\log n`$.** Multiplies two <i>n</i>-bit integers exactly at every input length in deterministic worst-case time $`O(n(\log n)^{1-\kappa})`$, with $`\kappa=2^{-182}`$, on one fixed finite-alphabet Turing machine with finitely many one-dimensional tapes. This disproves the Schönhage–Strassen $`n\log n`$ optimality conjecture in the ordinary multitape bit model. ([Lean](lean/docs/109.md))
 
 </td>
 </tr></tbody>
@@ -3313,7 +3322,7 @@ We show that a fixed deterministic Turing machine with one writable tape and hea
 <tbody><tr>
 <td>
 
-&emsp;[Subset Sum in Time $`O(2^{0.49n})`$ ](preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf)
+&emsp;[Subset Sum in Time O(2<sup>0.49<i>n</i></sup>)](preprints/Subset-Sum-in-Time-2-power-0-49n-October-4-2026/subset-sum.pdf)
 
 We give a uniform randomized classical algorithm for Subset Sum with bounded error and worst-case running time $`O(2^{0.49n})`$ on polynomial-bit inputs in a word-RAM model, where <i>n</i> is the number of input integers. The time bound holds on every random execution.
 
@@ -9133,9 +9142,310 @@ We realize finite positive diagonal affine maps of determinant one by effective 
 <tbody><tr>
 <td>
 
-&emsp;[Uniform Interior $`C^{1,\alpha}`$ Estimates for Infinity-Harmonic Functions](preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf)
+&emsp;[Uniform Interior C<sup>1,α</sup> Estimates for Infinity-Harmonic Functions](preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf)
 
 We prove a uniform interior $`C^{1,\alpha_d}`$ estimate for bounded infinity-harmonic functions in every dimension <i>d</i> ≥ 3. For some $`\alpha_d\in(0,1/3]`$ depending only on the dimension, the gradient's supremum norm and <i>α</i><sub><i>d</i></sub>-Hölder seminorm on <i>B</i><sub>1/2</sub> are bounded by a dimension-dependent constant times the oscillation on <i>B</i><sub>1</sub>. The exponent is not explicit, and no endpoint or boundary regularity claim is made. In particular, infinity-harmonic functions are locally <i>C</i><sup>1</sup> on every open subset of ℝ<sup><i>d</i></sup>, for <i>d</i> ≥ 3.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+**378. Disproof of the Exponential Time Hypothesis.** For every fixed $`k\ge2`$, a deterministic algorithm counts the satisfying assignments of a $`k`$-CNF with $`n`$ variables and $`m`$ clauses in time $`(n+m)^{O_k(1)}2^{n/(\log n)^{1/2+o(1)}}`$. This yields superlinear circuit lower bounds for a language in $`\mathsf{E}^{\mathsf{NP}}`$ on infinitely many input lengths. ([Lean](lean/docs/378.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The Exponential Time Hypothesis is False](preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf)
+
+We give a deterministic algorithm for exactly counting the satisfying assignments of an arbitrary $`k`$-CNF formula. For every fixed $`k\ge2`$, on a formula with $`n`$ variables and $`m`$ clauses, our algorithm uses space polynomial in $`n`$ and $`m`$ and runs in time $`(n+m)^{O_k(1)}2^{n/(\log n)^{1/2+o(1)}}`$. Our algorithm refutes the Exponential Time Hypothesis (ETH), which postulates that deciding 3-SAT on $`n`$ variables requires $`2^{\Omega(n)}`$ time in the worst case.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-379"></a>**379. Euclidean tensor geometry and its applications to complexity and combinatorics.** Euclidean tensor prices yield strict separations of the arithmetic hierarchy, circuit lower bounds for Hamiltonian cycle over every field and for the permanent outside characteristic two, and an exponential bound for sunflower-free families with a fixed number of petals. The square matrix multiplication exponent is $`9/4`$ over every field. The logarithmic exponent of finite abelian Fourier transforms is $`1/2`$. Integer multiplication on tapes takes $`n(1+\log n)^{1/2+o(1)}`$ time on one fixed machine, and variable-count Weak ETH gives the matching logarithmic exponent. ([Lean](lean/docs/379.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Euclidean geometry in the asymptotic spectrum of tensors](preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf)
+
+Over any field, we assign costs to tensors with indices placed in a real Hilbert space so that a bit shared by two sites costs exactly their distance. On each finite set of two or more sites, the costs are scaled logarithms of invariants that add under direct sums, multiply under tensor products, and cannot increase under local linear maps. In every such system, a bit shared among finitely many sites costs the mean width of their convex hull, normalized to give a segment its length. For a triangle this is half its perimeter. Companion papers use these costs to compare tensors with the networks that produce them, yielding lower bounds for arithmetic circuits and an exponential bound on the size of sunflower-free set families.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Paths, trees and grids separate Valiant’s hierarchy](preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf)
+
+We prove that $`\mathsf{VP}\ne\mathsf{VNP}`$ over every field. Our witness is the state sum on an $`n\times n`$ square grid. It belongs to $`\mathsf{VNP}`$ and requires arithmetic circuits of size $`n^{\Omega((\log n)^{1/12})}`$. On binary trees and paths, the same construction separates arithmetic circuits from algebraic branching programs and branching programs from formulas, respectively. All three lower bounds hold in degree-component border complexity. We also characterize the graph families whose state sums have polynomial size in each model.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Circuit lower bounds for Hamiltonian cycle and the permanent](preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf)
+
+We prove that over every field, arithmetic circuits for the directed Hamiltonian cycle polynomial of order $`N`$ require at least $`\exp\!\bigl(c(\log N)^2/(\log\log N)^2\bigr)`$ gates for all sufficiently large $`N`$. The constant <i>c</i> &gt; 0 is absolute, and the threshold depends only on the characteristic. The same lower bound holds for the permanent outside characteristic two. Both bounds hold even when a circuit need only approximate the coefficients of degree $`N`$.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The logarithmic exponent of finite Fourier transforms](preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf)
+
+The minimum number of binary linear gates for a finite abelian Fourier transform of order $`N`$ is $`N(\log N)^{1/2+o(1)}`$. This holds over every field in which $`N`$ is invertible and which contains the required roots of unity. The same cost per transform holds for any number of independent inputs, even when gates can mix them. Formal polynomial multiplication has the same logarithmic exponent over every field, including for batches of independent products.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The logarithmic exponent of integer multiplication on tapes](preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf)
+
+A single deterministic multitape Turing machine multiplies two $`n`$-bit integers exactly in $`n(1+\log n)^{1/2+o(1)}`$ time and visits $`O(n)`$ tape cells. Under the variable-count Weak Exponential Time Hypothesis for 3-SAT, every deterministic multitape multiplier requires $`\Omega(n\sqrt{\log n})`$ steps in the worst case at each sufficiently large length. Under this hypothesis the optimal logarithmic exponent is therefore $`1/2`$. Exact integer division and integer square root have the same upper and conditional lower bounds.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The matrix multiplication exponent is nine fourths](preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf)
+
+We prove that the exponent of square matrix multiplication is $`9/4`$ over every field. The upper bound was known. For each $`n\ge2`$, a formal arithmetic circuit multiplying two $`n\times n`$ matrices needs at least $`n^{9/4}/2`$ multiplication or division gates. The proof shows that a smaller exponent would compress tensor networks enough to violate a lower bound for testing whether the entries in each of several independent lists are distinct.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[An exponential bound for sunflowers](preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf)
+
+We prove the fixed-petal sunflower conjecture of Erdős and Rado. For every $`r\ge3`$, a family of more than $`B_r^k`$ distinct sets of size at most $`k`$ contains $`r`$ sets whose pairwise intersections are all the same. The base depends only on $`r`$ and satisfies $`\log B_r=O((\log r)^4(\log\log(2r))^{5/2})`$.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-380"></a>**380. Strongly polynomial-time linear programming.** A deterministic algorithm solves linear programs with arbitrary real coefficients in a number of steps polynomial in the numbers of variables and constraints, answering Smale’s ninth problem. Bounded simple rational polytopes can have graph diameter superpolynomial in their facet count, refuting the polynomial Hirsch conjecture. For any prescribed subpolynomial bound on face dimension, the examples can be chosen so that even moves across such faces require superpolynomially many steps. ([Lean](lean/docs/380.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Strongly polynomial linear programming](preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf)
+
+We give a deterministic strongly polynomial algorithm for linear programming, answering Smale’s ninth problem. For arbitrary real coefficients, the number of steps is bounded by a polynomial in the numbers of variables and constraints. For rational data, every intermediate number has bit length polynomial in the binary input length. The method also gives a strongly polynomial algorithm for convex quadratic programming. For finite turn-based mean-payoff games with perfect information, it gives strongly polynomial time for deterministic games and polynomial bit time for stochastic games with binary rational data.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Superpolynomial graph diameter of simple polytopes](preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf)
+
+We disprove the polynomial Hirsch conjecture. For every sufficiently large $`n`$, we construct a bounded simple rational polytope with exactly $`n`$ facets whose graph diameter grows faster than every fixed power of $`n`$. Its dimension grows more slowly than every positive power of $`n`$. For any prescribed subpolynomial $`s(n)`$, two vertices can remain superpolynomially far apart even when a single step may cross any face of dimension at most $`s(n)`$.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-381"></a>**381. Exotic four-spheres and the smooth Poincaré conjecture.** The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard $`S^4`$ with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of $`S^4`$ with Yamabe invariant at most $`-8\sqrt{2}\,\pi`$. One has invariant exactly $`-8\sqrt{2}\,\pi`$, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homotopy four-spheres. The full monoid is not finitely generated. In one infinite family, sums with no index in common are nondiffeomorphic unless both are empty, even when repetitions are allowed and orientations are forgotten. ([Lean](lean/docs/381.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Exotic four-spheres detected by Khovanov homology](preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+
+We disprove the smooth four-dimensional Poincaré conjecture. We construct homotopy four-spheres in which oppositely oriented pairs of parallel copies of a torus, taken in arbitrary multiplicity, give linearly independent classes in the rational skein lasagna module. Every handle decomposition requires both one- and three-handles. Removing the interior of a coordinate ball gives an exotic compact four-ball that admits no smooth embedding in standard $`S^4`$. The handle and embedding obstructions persist under connected sum with any homotopy four-sphere. We identify a tensor category in annular Khovanov theory with graded representations of the arc group of $`\mathrm{PGL}_2`$ and use this description to show that powers of a squared trace on the pieces remain independent after gluing.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Gluing, sweep operators and skein width in dimension four](preprints/Gluing-sweep-operators-and-skein-width-in-dimension-four-December-4-2026/paper.pdf)
+
+We construct a derived gluing theory for framed Khovanov skein lasagna modules. If surgery on $`r`$ loops in $`\#^r(S^1\times S^3)`$ gives a four-manifold $`W`$ with finite first homology, the unlifted evaluation of its puncture at the empty link has cohomology of dimension $`|H_1(W;\mathbb Z)|`$ over $`\mathbb C`$. We deduce that if a homotopy four-sphere admits a handle decomposition without one-handles, the empty surface spans the cohomology of its puncture evaluation. The main tool is a family of operators obtained by sweeping auxiliary curves through the links on a cut. Torus sweeps satisfy rank-two trace identities. For tori and spheres, leading pole coefficients allow us to reduce the number of intersections with the sweeping surface. For manifolds with nonempty boundary we also bound the dimension of the subspace of the unlifted evaluation spanned in bidegree $`(0,0)`$ by fillings of bounded skein width.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[A smoothly knotted two-sphere with infinite cyclic knot group](preprints/A-smoothly-knotted-two-sphere-with-infinite-cyclic-knot-group-December-4-2026/paper.pdf)
+
+We disprove the smooth unknotting conjecture for two-knots. We construct a sphere in the standard smooth $`S^4`$ with infinite cyclic knot group. It is topologically unknotted but bounds no smoothly embedded three-ball. Surgery on the sphere gives an exotic $`S^1\times S^3`$ that is not diffeomorphic to the connected sum of the standard product with any smooth homotopy four-sphere. The universal cover of the open knot complement is an exotic $`\mathbb R^4`$. The obstruction comes from a framed torus in the knot exterior. In each finite cyclic cover of the surgery manifold, a Khovanov skein evaluation distinguishes the framed lifts of this torus and shows that none lies in a smooth four-ball.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Polynomial monopole degrees and infinitely many exotic four-spheres](preprints/Polynomial-monopole-degrees-and-infinitely-many-exotic-four-spheres-December-4-2026/paper.pdf)
+
+We prove that $`S^4`$ has infinitely many pairwise nondiffeomorphic smoothings with Yamabe invariant at most $`-8\sqrt{2}\,\pi`$. This gives a negative answer to the smooth four-dimensional Poincaré conjecture. On oriented rational homology four-spheres with odd-order first homology, we extend a signed count of nonabelian monopoles to a rational-valued invariant. It is polynomial in the multiplicities of homotopy spheres in a connected sum. This polynomiality lets us deduce infinitude from a single nonzero count computed in a companion paper.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The exact Yamabe invariant of an exotic four-sphere](preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf)
+
+We construct a smooth homotopy four-sphere with Yamabe invariant $`-8\sqrt{2}\,\pi`$. Every conformal class has strictly smaller Yamabe constant. The sign distinguishes this sphere from the standard one, disproving the smooth four-dimensional Poincaré conjecture. For the upper bound we prove that a nonabelian monopole degree is nonzero modulo three and rule out equality in the resulting scalar curvature estimate by a holonomy argument. For the lower bound we construct metrics that agree on exhausting compact sets with a complete Kähler–Einstein metric on an open surface.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The connected-sum monoid of smooth homotopy four-spheres](preprints/The-connected-sum-monoid-of-smooth-homotopy-four-spheres-December-4-2026/paper.pdf)
+
+The connected-sum monoid of oriented smooth homotopy four-spheres contains a free cyclic submonoid and is not finitely generated. We exhibit a sphere whose connected-sum powers are pairwise nondiffeomorphic, and an infinite family in which two sums with no index in common are nondiffeomorphic unless both are empty. Repetitions are allowed, and both distinctions persist after forgetting the orientations of the sums. The result on powers follows from polynomiality of a monopole degree. To distinguish sums, we use collisions of weights in Khovanov theory to recover arithmetic information from knot exteriors even when the decomposition of the manifold is forgotten.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-382"></a>**382. Arithmetic tensor geometry, periods and transcendence.** Proves Schanuel’s conjecture over ℂ and its <i>p</i>-adic analogue for every prime. In particular, <i>e</i> and π are algebraically independent. The complex case also implies the four exponentials conjecture. The first-order theory of the real exponential field is decidable, answering Tarski’s question. The numbers π, ζ(3), ζ(5), … are algebraically independent, and Zagier’s dimension formula holds for multiple zeta values. The Mumford–Tate conjecture holds for abelian varieties and 1-motives over finitely generated subfields of ℂ. The conjectures of Leopoldt and Gross–Kuz’min hold for every number field and every prime. ([Lean](lean/docs/382.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Arithmetic tensor geometry](preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf)
+
+We study how accurately an algebraic tensor can reproduce shared indices at one embedding of a number field when it admits simple approximations at other places. Place the tensor factors at points of a plane. The cost of a shared index is half the perimeter of the convex hull of its points times the binary logarithm of the number of possible values. A wire shares an index between two points. In this case the half-perimeter is their distance. Costs add under tensor product. Let <i>Y</i> be a product of shared indices of total cost <i>w</i>. Approximate <i>Y</i><sup>⊗<i>n</i></sup> by a dyadic tensor that is a sum of subexponentially many images of wire products under linear maps acting separately at each point. Allow two errors, one tending to zero in relative Euclidean norm and one with entries divisible by 2<sup><i>q</i></sup> for an integer <i>q</i> ≥ 1. If the dyadic tensor has <i>o</i>(<i>q</i>) binary fractional places, some wire product costs at least <i>nw</i> − <i>o</i>(<i>n</i>). Thus sharing <i>n</i> bits among the vertices of a unit equilateral triangle requires at least 3<i>n</i>/2 − <i>o</i>(<i>n</i>) bits of wire capacity in some summand. We apply the bound to limit the accuracy of simultaneous approximations at archimedean places and at places above a fixed prime.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Adelic comparison for tensors and Hodge filtrations](preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf)
+
+We extend the product formula to a comparison of tensor measurements that are additive under tensor product. We place the factors of a tensor over a totally imaginary number field at points of a plane. For a nonzero matrix placed at two points a unit distance apart, the global measurement is the logarithm of its rank. For each λ &gt; 0 we construct a distribution of local measurements at each place. For a nonzero tensor the local value is at most the global value plus λ times the logarithm of the local coefficient norm. The weighted sum of the expected gaps in these bounds is at most λ times the logarithmic height of the tensor. We compare Hodge filtrations of polarized integral variations of weight zero on punctured lines. Fix two sets of embeddings and a bounded list of admissible tests. Under the hypotheses of Section H1, including a height bound, we choose one embedding from each set at each scale. The same pair works for every test in the list. For each test, the normalized squared displacements of the encoded filtration at the two embeddings have the same limit along a fixed nonprincipal ultrafilter.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Monodromy and algebraic relations among periods](preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf)
+
+We study polynomial relations over the algebraic numbers among periods of smooth quasi-projective varieties over number fields, including periods relative to smooth divisors. We allow systems built from their cohomology and Tate lines by sums, tensor products and subquotients with compatible Betti, de Rham and 2-adic maps. We prove that the connected 2-adic algebraic monodromy group is defined over the rationals in Betti coordinates and that every such relation holds on the entire orbit of the period matrix under this group. The dimension of the group therefore gives a lower bound for the transcendence degree of the period matrix. For an elliptic curve over a number field with no geometric complex multiplication, the two periods and two quasiperiods are algebraically independent. In families we bound the mean order of vanishing of functions by studying the arithmetic translates of a single evaluation. We compare a finite list of filtrations simultaneously using the same embeddings.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Schanuel’s conjecture](preprints/Schanuels-conjecture-December-11-2026/paper.pdf)
+
+We prove Schanuel’s conjecture. If <i>m</i> complex numbers are linearly independent over the rationals, then among these numbers and their exponentials at least <i>m</i> are algebraically independent over ℚ. In particular, <i>e</i>, π, log π, <i>e</i><sup>π</sup>, π<sup><i>e</i></sup> are jointly algebraically independent. We also prove the four exponentials conjecture and its strong form. By a theorem of Macintyre and Wilkie, Schanuel’s conjecture implies that the first-order theory of the real exponential field is decidable. The proof treats <i>z</i> as an integral of <i>du</i>/<i>u</i> along a path from 1 to <i>e</i><sup><i>z</i></sup> and uses arithmetic estimates for periods.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The Mumford–Tate conjecture for abelian varieties](preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf)
+
+We prove the Mumford–Tate conjecture for abelian varieties over number fields at every prime. For such an abelian variety <i>A</i>, the full period matrix of <i>H</i><sup>1</sup>(<i>A</i>) has transcendence degree over the algebraic numbers equal to the dimension of the Mumford–Tate group of <i>A</i>. By specialization and Jossen’s reduction to the abelian case we obtain the conjecture for 1-motives over finitely generated subfields of ℂ.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Algebraic independence of odd zeta values](preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf)
+
+We prove that π, ζ(3), ζ(5), … are algebraically independent over the algebraic numbers. We also prove that the multiple zeta values indexed by words in 2 and 3, including the empty word, form a basis for the algebra of multiple zeta values over either ℚ or the algebraic numbers. In particular, its dimension in weight <i>w</i> is the coefficient of <i>t</i><sup><i>w</i></sup> in 1/(1 − <i>t</i><sup>2</sup> − <i>t</i><sup>3</sup>), as Zagier conjectured over ℚ.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The conjectures of Leopoldt and Gross–Kuz’min](preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf)
+
+Fix a prime <i>p</i> and normalize the <i>p</i>-adic logarithm by log<sub><i>p</i></sub> <i>p</i> = 0. Let <i>L</i><sub>1</sub>, …, <i>L</i><sub><i>s</i></sub> be <i>p</i>-adic logarithms of nonzero algebraic numbers. We prove that if the <i>L</i><sub><i>i</i></sub> are linearly independent over ℚ, then they are algebraically independent over the algebraic numbers. For an arbitrary list, the rational linear relations among the <i>L</i><sub><i>i</i></sub> generate the ideal of polynomial relations over the algebraic numbers. We deduce the regulator rank formulas conjectured by Leopoldt and Gross–Kuz’min for every number field and every prime. For totally odd Artin representations over totally real fields, we also prove Gross’s formulas for the order of vanishing and the leading term at zero of the associated <i>p</i>-adic <i>L</i>-functions. We prove the <i>p</i>-adic four exponentials conjecture on the disc of convergence of the exponential.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The p-adic Schanuel conjecture](preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf)
+
+We prove the full <i>p</i>-adic Schanuel conjecture for every prime <i>p</i>. Let <i>z</i><sub>1</sub>, …, <i>z</i><sub><i>n</i></sub> lie in the open disk of convergence of the <i>p</i>-adic exponential in ℂ<sub><i>p</i></sub>. If the <i>z</i><sub><i>i</i></sub> are linearly independent over ℚ, at least <i>n</i> of the 2<i>n</i> numbers <i>z</i><sub><i>i</i></sub>, exp<sub><i>p</i></sub>(<i>z</i><sub><i>i</i></sub>) are algebraically independent over ℚ. For arbitrary <i>z</i><sub><i>i</i></sub> in the disk, the transcendence degree is the sum of two dimensions. One is the dimension of the rational span of the <i>z</i><sub><i>i</i></sub>. The other is the local dimension of the intersection of the exponential graph with the algebraic locus of the point over the algebraic numbers. On a fixed variety of dimension <i>D</i> over the algebraic numbers, only finitely many graph points have arguments spanning a rational vector space of dimension <i>D</i>.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-383"></a>**383. Diophantine problems.** Proves the <i>abc</i> conjecture over every number field and an effective form of Vojta’s truncated height conjecture. For coprime positive integers with <i>a</i> + <i>b</i> = <i>c</i>, the least constant <i>K</i><sub>ε</sub> in <i>c</i> ≤ <i>K</i><sub>ε</sub> rad(<i>abc</i>)<sup>1+ε</sup> is computable for rational ε &gt; 0. The papers also prove Lang’s geometric conjecture and strong Bombieri–Lang over finitely generated fields of characteristic zero. On smooth projective curves of genus at least two, the number of rational points is bounded in terms of the genus and the number field alone. A third paper proves effective Zilber–Pink for complex mixed Shimura varieties. ([Lean](lean/docs/383.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The abc conjecture](preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+
+For coprime positive integers <i>a</i>, <i>b</i>, <i>c</i> with <i>a</i> + <i>b</i> = <i>c</i> we give an explicit upper bound for <i>c</i>/rad(<i>abc</i>)<sup>1+ε</sup> for each real ε &gt; 0, where the radical counts each prime factor once. For rational ε &gt; 0 we show how to compute the least such bound. These results use the effective truncated Vojta inequality and its numerical specialization to the line marked at 0, 1, ∞. An independent proof of the <i>abc</i> conjecture gives an explicit bound on the number of dyadic intervals of logarithmic height containing triples with rad(<i>abc</i>) ≤ <i>c</i><sup>1−η</sup> for fixed 0 &lt; η &lt; 1. We also prove a height inequality for marked curves over number fields of bounded degree, counting each prime of contact once. With the ambient dimension, curve degree, number and degrees of the equations, and number of marks bounded, the error is linear in the heights of the equations and marks and in the logarithmic root discriminant. In particular, we prove the <i>abc</i> conjecture over every fixed number field.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Vojta’s conjecture and strong Bombieri–Lang](preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf)
+
+We prove an effective form of Vojta’s truncated height conjecture over number fields. For points of bounded degree we compute both a proper exceptional set and an additive constant. Each nonexcluded prime of contact with the boundary counts once, and the logarithmic root discriminant has coefficient one. On the three-marked line we obtain effective <i>abc</i> and give an explicit bound for integer triples. We also prove Lang’s geometric conjecture. On a projective variety of general type over an algebraically closed field of characteristic zero, the union of positive-dimensional subvarieties that fail to be of general type is a proper closed subset. For projective pairs of log general type we bound an ample height in terms of the truncated count and discriminant outside a single geometric exceptional locus. We deduce strong Bombieri–Lang over finitely generated fields of characteristic zero and finiteness of integral points off the same locus over finitely generated rings.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Effective Zilber–Pink for mixed Shimura varieties](preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf)
+
+We prove an effective form of Pink’s conjecture for complex mixed Shimura varieties. Fix such a variety and a locally closed embedding in projective space. The defect of an irreducible subvariety is its codimension in its special closure, the smallest special subvariety containing it. An irreducible subvariety closed in a locally closed subset <i>Y</i> is optimal if its defect is less than that of every strictly larger irreducible subvariety closed in <i>Y</i>. For irreducible <i>Y</i> we bound the sum of the degrees of its optima, including points, by a recursive function of deg <i>Y</i>. On a connected component at congruence level, with embedding and <i>Y</i> over the algebraic numbers, we list each optimum with its defect and special closure, even for reducible <i>Y</i>.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-384"></a>**384. The extended Riemann hypothesis for Dedekind zeta functions.** Proves the Riemann hypothesis and extends it to every number field. Every zero of a Dedekind zeta function in the strip 0 &lt; Re <i>s</i> &lt; 1 has real part 1/2. The same holds for Dirichlet <i>L</i>-functions and for finite-order Hecke <i>L</i>-functions over any number field. ([Lean](lean/docs/384.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The extended Riemann hypothesis for Dedekind zeta functions](preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf)
+
+We give a proof of the extended Riemann hypothesis for Dedekind zeta functions. For every number field <i>K</i>, each zero of ζ<sub><i>K</i></sub>(<i>s</i>) in 0 &lt; Re <i>s</i> &lt; 1 has real part 1/2.
 
 </td>
 </tr></tbody>

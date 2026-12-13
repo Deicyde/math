@@ -5,6 +5,7 @@
     "OAI.RowColumn.occupied_overlap_endpoint",
     "OAI.RowColumn.occupied_overlap"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

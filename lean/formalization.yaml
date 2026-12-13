@@ -219,6 +219,16 @@ sources:
     id: ../preprints/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026/Additive-hardness-and-unbounded-configuration-gaps-in-bin-packing-September-24-2026.pdf
     type: article
 
+  - title: "Adelic comparison for tensors and Hodge filtrations"
+    authors: ["OpenAI"]
+    id: ../preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf
+    type: article
+
+  - title: "Algebraic independence of odd zeta values"
+    authors: ["OpenAI"]
+    id: ../preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf
+    type: article
+
   - title: "Almost-everywhere Fourier convergence in L log L"
     authors: ["OpenAI"]
     id: ../preprints/Almost-everywhere-Fourier-convergence-in-L-log-L-September-23-2026/paper.pdf
@@ -264,6 +274,11 @@ sources:
     id: ../preprints/An-explicit-power-saving-for-the-exact-discrete-Fourier-transform-September-25-2026/main.pdf
     type: article
 
+  - title: "An exponential bound for sunflowers"
+    authors: ["OpenAI"]
+    id: ../preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf
+    type: article
+
   - title: "An exponential state lower bound for two-way nondeterministic complementation"
     authors: ["OpenAI"]
     id: ../preprints/An-exponential-state-lower-bound-for-two-way-nondeterministic-complementation-September-25-2026/paper.pdf
@@ -287,6 +302,11 @@ sources:
   - title: "Approximate counting of common bases of two matroids"
     authors: ["OpenAI"]
     id: ../preprints/Approximate-counting-of-common-bases-of-two-matroids-September-23-2026/main.pdf
+    type: article
+
+  - title: "Arithmetic tensor geometry"
+    authors: ["OpenAI"]
+    id: ../preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf
     type: article
 
   - title: "Asymptotic midpoint uniform convexity and unbounded diamond distortion in a reflexive tree space"
@@ -339,6 +359,11 @@ sources:
     id: ../preprints/Choiceless-polynomial-time-with-counting-does-not-capture-polynomial-time-September-23-2026/paper.pdf
     type: article
 
+  - title: "Circuit lower bounds for Hamiltonian cycle and the permanent"
+    authors: ["OpenAI"]
+    id: ../preprints/Circuit-lower-bounds-for-Hamiltonian-cycle-and-the-permanent-November-24-2026/paper.pdf
+    type: article
+
   - title: "Classical capacity and entropy inequalities for generalized amplitude damping"
     authors: ["OpenAI"]
     id: ../preprints/Classical-capacity-and-entropy-inequalities-for-generalized-amplitude-damping-September-24-2026/paper.pdf
@@ -389,9 +414,19 @@ sources:
     id: ../preprints/Diamond-distortion-from-midpoint-and-tree-energies-September-27-2026/manuscript.pdf
     type: article
 
+  - title: "Effective Zilber–Pink for mixed Shimura varieties"
+    authors: ["OpenAI"]
+    id: ../preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf
+    type: article
+
   - title: "Entropy and Face Dimension of the Perfect-Matching Polytope"
     authors: ["OpenAI"]
     id: ../preprints/Entropy-and-Face-Dimension-of-the-Perfect-Matching-Polytope-September-23-2026/main.pdf
+    type: article
+
+  - title: "Euclidean geometry in the asymptotic spectrum of tensors"
+    authors: ["OpenAI"]
+    id: ../preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf
     type: article
 
   - title: "Exact asymptotic moduli in a Daugavet subspace of L1"
@@ -464,6 +499,11 @@ sources:
     id: ../preprints/Lipschitz-Equivalent-Separable-Banach-Spaces-Need-Not-Be-Linearly-Isomorphic-September-24-2026/paper.pdf
     type: article
 
+  - title: "Local smoothing for the Euclidean wave equation"
+    authors: ["OpenAI"]
+    id: ../preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf
+    type: article
+
   - title: "Maximal Seshadri constants on arbitrary polarized surfaces"
     authors: ["OpenAI"]
     id: ../preprints/Maximal-Seshadri-Constants-on-Arbitrary-Polarized-Surfaces-September-23-2026/main.pdf
@@ -489,6 +529,11 @@ sources:
     id: ../preprints/Midpoint-lenses-in-segment-spaces-September-27-2026/manuscript.pdf
     type: article
 
+  - title: "Monodromy and algebraic relations among periods"
+    authors: ["OpenAI"]
+    id: ../preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/paper.pdf
+    type: article
+
   - title: "Nagata's conjecture for plane curves"
     authors: ["OpenAI"]
     id: ../preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf
@@ -507,6 +552,11 @@ sources:
   - title: "Nonuniqueness for Bounded Measurable Scalar Conductivities in Three Dimensions"
     authors: ["OpenAI"]
     id: ../preprints/Nonuniqueness-for-Bounded-Measurable-Scalar-Conductivities-in-Three-Dimensions-September-23-2026/paper.pdf
+    type: article
+
+  - title: "Paths, trees and grids separate Valiant’s hierarchy"
+    authors: ["OpenAI"]
+    id: ../preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf
     type: article
 
   - title: "Perfect completeness for 2-to-1 games"
@@ -599,6 +649,11 @@ sources:
     id: ../preprints/Routing-densities-and-representation-contraction-for-Thorp-sweeps-September-26-2026/paper.pdf
     type: article
 
+  - title: "Schanuel’s conjecture"
+    authors: ["OpenAI"]
+    id: ../preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+    type: article
+
   - title: "Sharp binary-information contraction on the discrete cube"
     authors: ["OpenAI"]
     id: ../preprints/Sharp-binary-information-contraction-on-the-discrete-cube-September-24-2026/main.pdf
@@ -649,6 +704,11 @@ sources:
     id: ../preprints/Strict-convexity-and-differentiability-of-the-planar-exponential-first-passage-limit-shape-September-24-2026/main.pdf
     type: article
 
+  - title: "Strongly polynomial linear programming"
+    authors: ["OpenAI"]
+    id: ../preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf
+    type: article
+
   - title: "Subpolynomial dimension reduction in $L_p$"
     authors: ["OpenAI"]
     id: ../preprints/Subpolynomial-dimension-reduction-in-Lp-September-23-2026/paper.pdf
@@ -662,6 +722,11 @@ sources:
   - title: "Subsphere methods for memory–sample lower bounds in noiseless Gaussian regression"
     authors: ["OpenAI"]
     id: ../preprints/Subsphere-methods-for-memory-sample-lower-bounds-in-noiseless-Gaussian-regression-September-27-2026/paper.pdf
+    type: article
+
+  - title: "Superpolynomial graph diameter of simple polytopes"
+    authors: ["OpenAI"]
+    id: ../preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf
     type: article
 
   - title: "Symmetry of semialgebraic bounded domains with compact quotient"
@@ -684,6 +749,11 @@ sources:
     id: ../preprints/Taming-implies-compatibility-on-four-manifolds-September-23-2026/paper.pdf
     type: article
 
+  - title: "The abc conjecture"
+    authors: ["OpenAI"]
+    id: ../preprints/The-abc-conjecture-December-11-2026/paper.pdf
+    type: article
+
   - title: "The Bass trace conjecture and the characteristic-zero Kaplansky idempotent conjecture"
     authors: ["OpenAI"]
     id: ../preprints/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026/The-Bass-trace-conjecture-for-complex-group-rings-September-24-2026.pdf
@@ -697,6 +767,11 @@ sources:
   - title: "The complete Crouzeix theorem: optimal similarity and a common positive boundary representation"
     authors: ["OpenAI"]
     id: ../preprints/The-complete-Crouzeix-theorem-September-23-2026/paper.pdf
+    type: article
+
+  - title: "The conjectures of Leopoldt and Gross–Kuz’min"
+    authors: ["OpenAI"]
+    id: ../preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf
     type: article
 
   - title: "The cotype–cotype conjecture under the approximation property"
@@ -734,6 +809,21 @@ sources:
     id: ../preprints/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026/The-Euclidean-Steinitz-Bergstrom-theorem-September-24-2026.pdf
     type: article
 
+  - title: "The exact Yamabe invariant of an exotic four-sphere"
+    authors: ["OpenAI"]
+    id: ../preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf
+    type: article
+
+  - title: "The Exponential Time Hypothesis is False"
+    authors: ["OpenAI"]
+    id: ../preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf
+    type: article
+
+  - title: "The extended Riemann hypothesis for Dedekind zeta functions"
+    authors: ["OpenAI"]
+    id: ../preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf
+    type: article
+
   - title: "The Factor-Two Hardness Threshold for Vertex Cover"
     authors: ["OpenAI"]
     id: ../preprints/The-Factor-Two-Hardness-Threshold-for-Vertex-Cover-September-23-2026/paper.pdf
@@ -764,9 +854,34 @@ sources:
     id: ../preprints/The-logarithmic-Brunn-Minkowski-conjecture-September-23-2026/paper.pdf
     type: article
 
+  - title: "The logarithmic exponent of finite Fourier transforms"
+    authors: ["OpenAI"]
+    id: ../preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf
+    type: article
+
+  - title: "The logarithmic exponent of integer multiplication on tapes"
+    authors: ["OpenAI"]
+    id: ../preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/paper.pdf
+    type: article
+
+  - title: "The matrix multiplication exponent is nine fourths"
+    authors: ["OpenAI"]
+    id: ../preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf
+    type: article
+
   - title: "The maximal triangular Hilbert transform at the symmetric point"
     authors: ["OpenAI"]
     id: ../preprints/The-maximal-triangular-Hilbert-transform-at-the-symmetric-point-September-24-2026/paper.pdf
+    type: article
+
+  - title: "The Mumford–Tate conjecture for abelian varieties"
+    authors: ["OpenAI"]
+    id: ../preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf
+    type: article
+
+  - title: "The p-adic Schanuel conjecture"
+    authors: ["OpenAI"]
+    id: ../preprints/The-p-adic-Schanuel-conjecture-December-11-2026/paper.pdf
     type: article
 
   - title: "The Partition Principle does not imply Choice"
@@ -777,6 +892,11 @@ sources:
   - title: "The Quasi-Riemann Hypothesis: A Zero-Free Half-Plane Re(s)>7/8"
     authors: ["OpenAI"]
     id: ../preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf
+    type: article
+
+  - title: "The rational Hodge conjecture for CM abelian varieties"
+    authors: ["OpenAI"]
+    id: ../preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf
     type: article
 
   - title: "The second Kahn–Kalai conjecture"
@@ -869,23 +989,33 @@ sources:
     id: ../preprints/Universal-cover-splitting-for-compact-Kahler-manifolds-September-23-2026/paper.pdf
     type: article
 
+  - title: "Vojta’s conjecture and strong Bombieri–Lang"
+    authors: ["OpenAI"]
+    id: ../preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf
+    type: article
+
+  - title: "VP and VNP are different"
+    authors: ["OpenAI"]
+    id: ../preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf
+    type: article
+
   - title: "Weak Hessian bounds along every geodesic in RCD spaces"
     authors: ["OpenAI"]
     id: ../preprints/Weak-Hessian-bounds-along-every-geodesic-in-RCD-spaces-September-24-2026/weak-hessian-geodesics.pdf
     type: article
 
 related_formalizations:
-  # Imported libraries, ordered by direct import count in project Lean sources.
+  # Ordered by explicit imports in project Lean sources, excluding vendored library sources.
   - id: https://github.com/leanprover-community/mathlib4
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/lean4
     relationship: builds-on
 
   - id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
     relationship: builds-on
 
-  - id: https://github.com/n-yamaguchi-0729/ClassFieldTheory
-    relationship: builds-on
-
-  - id: https://github.com/CBirkbeck/AINTLIB
+  - id: https://github.com/leanprover-community/batteries
     relationship: builds-on
 
   - id: https://github.com/math-inc/strongpnt
@@ -894,22 +1024,31 @@ related_formalizations:
   - id: https://github.com/abenenson/rellich-kondrachov
     relationship: builds-on
 
-  - id: https://github.com/harfe/fixed-point-theorems-lean4
+  - id: https://github.com/ZIB-IOL/lemmata
+    relationship: builds-on
+
+  - id: https://github.com/cslib-community/complexitylib
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/hex-lll
     relationship: builds-on
 
   - id: https://github.com/TauCetiProject/TauCeti
     relationship: builds-on
 
-  - id: https://github.com/fpvandoorn/carleson
+  - id: https://github.com/leanprover/hex-lll-theory
     relationship: builds-on
 
-  - id: https://github.com/lana-agents/heights
+  - id: https://github.com/n-yamaguchi-0729/ClassFieldTheory
+    relationship: builds-on
+
+  - id: https://github.com/harfe/fixed-point-theorems-lean4
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/hex-gram-schmidt-mathlib
     relationship: builds-on
 
   - id: https://github.com/Aaron1011/gromov
-    relationship: builds-on
-
-  - id: https://github.com/lana-agents/iut
     relationship: builds-on
 
   - id: https://github.com/alonamaloh/schoenflies-lean
@@ -918,10 +1057,38 @@ related_formalizations:
   - id: https://github.com/leanprover-community/sphere-eversion
     relationship: builds-on
 
-  - id: https://github.com/ahhwuhu/zeta_3_irrational
+  - id: https://github.com/leanprover/hex-matrix-mathlib
+    relationship: builds-on
+
+  - id: https://github.com/CBirkbeck/AINTLIB
     relationship: builds-on
 
   - id: https://github.com/BennyAvelin/AbsorptionCutoff
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/cslib
+    relationship: builds-on
+
+  - id: https://github.com/leanprover/hex-matrix
+    relationship: builds-on
+
+  - id: https://github.com/Paul-Lez/HodgeConjecture
+    relationship: builds-on
+
+  # Related formalizations with zero direct imports.
+  - id: https://github.com/google-deepmind/formal-conjectures
+    relationship: builds-on
+
+  - id: https://github.com/fpvandoorn/carleson
+    relationship: builds-on
+
+  - id: https://github.com/lana-agents/heights
+    relationship: builds-on
+
+  - id: https://github.com/lana-agents/iut
+    relationship: builds-on
+
+  - id: https://github.com/ahhwuhu/zeta_3_irrational
     relationship: builds-on
 
   - id: https://github.com/lana-agents/belyi
@@ -974,9 +1141,25 @@ status:
       declaration: OAI.AbhyankarSathaye.exists_noncoordinate_polynomial
       file: OAI/AlgebraicGeometry/AbhyankarSathaye/Counterexample.lean
 
+    - comparator_config: ComparatorChallenges/AlgebraicIndependenceEPi.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_pi
+      file: OAI/NumberTheory/Transcendence/Exponential/EulerPi.lean
+
+    - comparator_config: ComparatorChallenges/AlgebraicIndependenceExpPi.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_exp_pi
+      file: OAI/NumberTheory/Transcendence/Exponential/EulerPi.lean
+
+    - comparator_config: ComparatorChallenges/AlgebraicIndependenceExpPi.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.algebraicIndependent_e_add_pi_e_mul_pi
+      file: OAI/NumberTheory/Transcendence/Exponential/EulerPi.lean
+
     - comparator_config: ComparatorChallenges/AmplitudeDamping.json
       declaration: OAI.GAD.main
       file: OAI/InformationTheory/AmplitudeDamping/Main.lean
+
+    - comparator_config: ComparatorChallenges/ArithmeticHierarchy.json
+      declaration: OAI.Hierarchy.Valiant.strict_inclusions
+      file: OAI/Hierarchy/Strict.lean
 
     - comparator_config: ComparatorChallenges/ArnoldCounterexample.json
       declaration: OAI.ArnoldCounterexample.main
@@ -1074,6 +1257,18 @@ status:
       declaration: OAI.CirculantHadamard.exists_iff_order_one_or_four
       file: OAI/LinearAlgebra/CirculantHadamard/Main.lean
 
+    - comparator_config: ComparatorChallenges/ClassicalABC.json
+      declaration: OAI.NumberTheory.ABC.abc
+      file: OAI/NumberTheory/ABC/Main.lean
+
+    - comparator_config: ComparatorChallenges/ClassicalABC.json
+      declaration: OAI.NumberTheory.ABC.abc.variants.lt_constant_mul
+      file: OAI/NumberTheory/ABC/Main.lean
+
+    - comparator_config: ComparatorChallenges/ClassicalABC.json
+      declaration: OAI.NumberTheory.ABC.abc.variants.quality
+      file: OAI/NumberTheory/ABC/Main.lean
+
     - comparator_config: ComparatorChallenges/ClassicalON.json
       declaration: OAI.ClassicalON.main
       file: OAI/Probability/ClassicalON/Main.lean
@@ -1105,6 +1300,18 @@ status:
     - comparator_config: ComparatorChallenges/ComplexCancellation.json
       declaration: OAI.ComplexCancellation.main
       file: OAI/Algebra/AffineCancellation/Main.lean
+
+    - comparator_config: ComparatorChallenges/ComplexFourExponentials.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.four_exponentials_logarithm
+      file: OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean
+
+    - comparator_config: ComparatorChallenges/ComplexLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_logarithms
+      file: OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean
+
+    - comparator_config: ComparatorChallenges/ComplexLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.algebraicIndependent_pi_primeLogs
+      file: OAI/NumberTheory/Transcendence/MixedTate/NumericalPeriods.lean
 
     - comparator_config: ComparatorChallenges/Conductivity.json
       declaration: OAI.ScalarConductivity.main_nonuniqueness
@@ -1145,6 +1352,26 @@ status:
     - comparator_config: ComparatorChallenges/CriticalZ3.json
       declaration: OAI.CriticalZ3.critical_no_infinite
       file: OAI/Probability/CriticalZ3/Main.lean
+
+    - comparator_config: ComparatorChallenges/CurvePeriodApproximation.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
+
+    - comparator_config: ComparatorChallenges/CurvePeriodApproximation.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
+
+    - comparator_config: ComparatorChallenges/CurvePeriodApproximation.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
+
+    - comparator_config: ComparatorChallenges/CurvePeriodSubspace.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.projective_subspace
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
+
+    - comparator_config: ComparatorChallenges/CurvePeriodSubspace.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.integer_subspace
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/ApproximationAndSubspace.lean
 
     - comparator_config: ComparatorChallenges/CycleDecomposition.json
       declaration: OAI.ErdosGallai.erdos_gallai
@@ -1190,6 +1417,50 @@ status:
       declaration: OAI.DoublingHilbert.main
       file: OAI/Geometry/DoublingHilbert/Main.lean
 
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.log_radical_bound
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.explicit_abc_bound
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.strict_cutoff
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.optimal_multiplier
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.primrec_maximizers
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveABC.json
+      declaration: OAI.NumberTheory.ABC.Effective.primrec_optimum
+      file: OAI/NumberTheory/ABC/Effective/Main.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveVojta.json
+      declaration: OAI.NumberTheory.EffectiveVojta.Solvers.coverage
+      file: OAI/NumberTheory/EffectiveVojta/SolverTheorems.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveVojta.json
+      declaration: OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct
+      file: OAI/NumberTheory/EffectiveVojta/SolverTheorems.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveVojta.json
+      declaration: OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct
+      file: OAI/NumberTheory/EffectiveVojta/SolverTheorems.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveZilberPink.json
+      declaration: OAI.AlgebraicGeometry.ZilberPink.Effective.computable_degree_bound
+      file: OAI/AlgebraicGeometry/ZilberPink/EffectiveTheorems.lean
+
+    - comparator_config: ComparatorChallenges/EffectiveZilberPink.json
+      declaration: OAI.AlgebraicGeometry.ZilberPink.Effective.computable_optimal_listing
+      file: OAI/AlgebraicGeometry/ZilberPink/EffectiveTheorems.lean
+
     - comparator_config: ComparatorChallenges/EgyptianFractions.json
       declaration: OAI.Problem337.main_double_log_order
       file: OAI/NumberTheory/EgyptianFractions/Main.lean
@@ -1218,6 +1489,34 @@ status:
       declaration: OAI.ExactFourier.main_theorem
       file: OAI/Computability/FourierCircuit/Main.lean
 
+    - comparator_config: ComparatorChallenges/ExactFourier.json
+      declaration: OAI.LinearAlgebra.FiniteFourier.fourierComplexity
+      file: OAI/LinearAlgebra/FiniteFourier/Main.lean
+
+    - comparator_config: ComparatorChallenges/ExactFourier.json
+      declaration: OAI.LinearAlgebra.FiniteFourier.batchedFourierComplexity
+      file: OAI/LinearAlgebra/FiniteFourier/BatchedTheorem.lean
+
+    - comparator_config: ComparatorChallenges/ExponentialPowers.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.transcendental_two_pow_e
+      file: OAI/NumberTheory/Transcendence/Exponential/Powers.lean
+
+    - comparator_config: ComparatorChallenges/ExponentialPowers.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.transcendental_e_pow_e_mul_two_pow_e
+      file: OAI/NumberTheory/Transcendence/Exponential/Powers.lean
+
+    - comparator_config: ComparatorChallenges/ExtendedRiemannHypothesis.json
+      declaration: OAI.NumberTheory.ExtendedRiemannHypothesis.riemannHypothesis
+      file: OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean
+
+    - comparator_config: ComparatorChallenges/ExtendedRiemannHypothesis.json
+      declaration: OAI.NumberTheory.GRH.generalized_riemann_hypothesis
+      file: OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean
+
+    - comparator_config: ComparatorChallenges/ExtendedRiemannHypothesis.json
+      declaration: OAI.NumberTheory.ERH.extended_riemann_hypothesis
+      file: OAI/NumberTheory/ExtendedRiemannHypothesis/FormalConjectures.lean
+
     - comparator_config: ComparatorChallenges/FactorGeneration.json
       declaration: OAI.Generator.single_generation_of_II1_separable_predual
       file: OAI/Analysis/FactorGeneration/Main.lean
@@ -1233,6 +1532,14 @@ status:
     - comparator_config: ComparatorChallenges/FoulkesHowe.json
       declaration: OAI.Problem346.canonical_foulkes_howe_surjective
       file: OAI/RepresentationTheory/FoulkesHowe/Stabilization.lean
+
+    - comparator_config: ComparatorChallenges/FourExponentials.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.four_exponentials_conjecture
+      file: OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean
+
+    - comparator_config: ComparatorChallenges/FourExponentials.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.two_pow_three_pow_transcendental
+      file: OAI/NumberTheory/Transcendence/Exponential/FourExponentials.lean
 
     - comparator_config: ComparatorChallenges/FourierLLogL.json
       declaration: OAI.FourierLLogL.paperMain
@@ -1286,6 +1593,14 @@ status:
       declaration: OAI.HarmonicCounterexample.main
       file: OAI/Geometry/HarmonicGrowth/Main.lean
 
+    - comparator_config: ComparatorChallenges/HeckeArtin.json
+      declaration: OAI.NumberTheory.ExtendedRiemannHypothesis.exists_heckeLFunction
+      file: OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean
+
+    - comparator_config: ComparatorChallenges/HeckeArtin.json
+      declaration: OAI.NumberTheory.ExtendedRiemannHypothesis.exists_artinLFunction
+      file: OAI/NumberTheory/ExtendedRiemannHypothesis/Main.lean
+
     - comparator_config: ComparatorChallenges/HeckeSevenEighths.json
       declaration: OAI.SevenEighths.HeckeFamily.LFunction_ne_zero_of_seven_eighths_lt_re
       file: OAI/NumberTheory/DirichletL/Hecke/Nonvanishing.lean
@@ -1293,6 +1608,46 @@ status:
     - comparator_config: ComparatorChallenges/HenonEmden.json
       declaration: OAI.HenonLaneEmden.main_nonexistence
       file: OAI/Analysis/HenonEmden/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.main
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.theorem_1_1
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.superpolynomial_graph_diameter
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.graph_diameter_beats_polynomials
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.not_polynomialHirsch
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/Hirsch.json
+      declaration: OAI.Geometry.Hirsch.theorem_1_2
+      file: OAI/Geometry/Hirsch/Main.lean
+
+    - comparator_config: ComparatorChallenges/HodgeConjectureCMAbelianVarieties/main.json
+      declaration: HodgeCM.hodge_conjecture_for_cm_abelian_varieties
+      file: ComparatorChallenges/HodgeConjectureCMAbelianVarieties/Solution.lean
+
+    - comparator_config: ComparatorChallenges/HoffmanBasis.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.Hoffman.algebraicIndependent_pi_oddZeta
+      file: OAI/NumberTheory/Transcendence/MixedTate/HoffmanBasis.lean
+
+    - comparator_config: ComparatorChallenges/HoffmanBasis.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_rat
+      file: OAI/NumberTheory/Transcendence/MixedTate/HoffmanBasis.lean
+
+    - comparator_config: ComparatorChallenges/HoffmanBasis.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.Hoffman.hoffman_basis_alg
+      file: OAI/NumberTheory/Transcendence/MixedTate/HoffmanBasis.lean
 
     - comparator_config: ComparatorChallenges/HoneycombBridgeMassSupport.json
       declaration: OAI.CriticalHoneycomb.finiteBridgeMassEstimate
@@ -1346,6 +1701,38 @@ status:
       declaration: OAI.Kaplansky.kaplansky_quasitrace_counterexample
       file: OAI/Analysis/Kaplansky/Main.lean
 
+    - comparator_config: ComparatorChallenges/LinearProgramming.json
+      declaration: OAI.Optimization.LinearProgramming.strongly_polynomial_feasibility
+      file: OAI/Optimization/LinearProgramming/Feasibility.lean
+
+    - comparator_config: ComparatorChallenges/LinearProgramming.json
+      declaration: OAI.Optimization.LinearProgramming.strongly_polynomial_optimization
+      file: OAI/Optimization/LinearProgramming/Optimization.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.euclidean_local_smoothing
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.bochner_riesz
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.spherical_restriction
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya_maximal
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.kakeya
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
+    - comparator_config: ComparatorChallenges/LocalSmoothing.json
+      declaration: OAI.Analysis.Fourier.LocalSmoothing.Comparator.stein_square
+      file: OAI/Analysis/Fourier/LocalSmoothing/Comparator.lean
+
     - comparator_config: ComparatorChallenges/Laughlin.json
       declaration: OAI.Laughlin.mainTarget_proved
       file: OAI/Analysis/Laughlin/Main.lean
@@ -1386,21 +1773,21 @@ status:
       declaration: OAI.MatchingEntropy.entropy_main
       file: OAI/Combinatorics/PerfectMatching/Main.lean
 
+    - comparator_config: ComparatorChallenges/MatrixExponent.json
+      declaration: OAI.LinearAlgebra.SpectralBooks.square_exponent
+      file: OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean
+
+    - comparator_config: ComparatorChallenges/MatrixExponent.json
+      declaration: OAI.LinearAlgebra.SpectralBooks.dual_exponent
+      file: OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean
+
+    - comparator_config: ComparatorChallenges/MatrixExponent.json
+      declaration: OAI.LinearAlgebra.SpectralBooks.rectangular_exponent
+      file: OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean
+
     - comparator_config: ComparatorChallenges/MatrixFields.json
       declaration: OAI.MatrixAllFields.MatrixMultiplication.AllFieldMain.omega_lt_source_constant
       file: OAI/LinearAlgebra/MatrixFields/Conclusions/AllFieldsBound.lean
-
-    - comparator_config: ComparatorChallenges/MatrixMultiplication.json
-      declaration: OAI.MatrixMultiplication.complex_omega_le_nine_quarters
-      file: OAI/LinearAlgebra/MatrixMultiplication/Main.lean
-
-    - comparator_config: ComparatorChallenges/MatrixMultiplication.json
-      declaration: OAI.MatrixMultiplication.complex_alpha_gt_93_div_200
-      file: OAI/LinearAlgebra/MatrixMultiplication/Main.lean
-
-    - comparator_config: ComparatorChallenges/MatrixMultiplication.json
-      declaration: OAI.MatrixMultiplication.complex_rectangular_omega_lt_523_div_250
-      file: OAI/LinearAlgebra/MatrixMultiplication/Main.lean
 
     - comparator_config: ComparatorChallenges/MatrixRemoval.json
       declaration: OAI.Problem348.no_polynomial_removal_bound
@@ -1422,9 +1809,29 @@ status:
       declaration: OAI.SegmentLenses.midpoint_lens_main
       file: OAI/Analysis/SegmentLenses/Main.lean
 
+    - comparator_config: ComparatorChallenges/MinimalFourTermException.json
+      declaration: OAI.NumberTheory.Vojta.Unbounded.minimal_four_term_exception
+      file: OAI/NumberTheory/Vojta/Unbounded/Four/MinimalException.lean
+
+    - comparator_config: ComparatorChallenges/MultitapeWeakETH.json
+      declaration: OAI.Computability.MultitapeWeakETH.main_of_weakETH
+      file: OAI/Computability/MultitapeWeakETH/Main.lean
+
+    - comparator_config: ComparatorChallenges/MultitapeWeakETH.json
+      declaration: OAI.Computability.MultitapeWeakETH.optimal_exponent_of_weakETH
+      file: OAI/Computability/MultitapeWeakETH/NearRoot.lean
+
     - comparator_config: ComparatorChallenges/Nagata.json
       declaration: OAI.Nagata.nagata_conjecture
       file: OAI/AlgebraicGeometry/PlaneCurves/Nagata.lean
+
+    - comparator_config: ComparatorChallenges/NearSquareRootMultiplication.json
+      declaration: OAI.Computability.IntegerMultiplication.sub_nlogn_integer_multiplication
+      file: OAI/Computability/IntegerMultiplication/Main.lean
+
+    - comparator_config: ComparatorChallenges/NearSquareRootMultiplication.json
+      declaration: OAI.Computability.NearSquareRoot.uniformIntegerMultiplication
+      file: OAI/Computability/NearSquareRoot/Main.lean
 
     - comparator_config: ComparatorChallenges/OddKaplansky.json
       declaration: OAI.OddKaplansky.main_theorem
@@ -1446,6 +1853,38 @@ status:
       declaration: OAI.OptimalMaxCut.main
       file: OAI/Computability/MaxCut/Main.lean
 
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.algebraicIndependent_logarithms
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmRelationIdeal
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.logarithmMeasure
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.fourExponentials
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.leopoldt
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicLogarithms.json
+      declaration: OAI.NumberTheory.Transcendence.PadicLogarithms.grossKuzmin_localNormLog
+      file: OAI/NumberTheory/Transcendence/PadicLogarithms/AlgebraicIndependence.lean
+
+    - comparator_config: ComparatorChallenges/PadicSchanuel.json
+      declaration: OAI.NumberTheory.Transcendence.PadicSchanuel.trdeg_ge_rationalRank
+      file: OAI/NumberTheory/Transcendence/PadicSchanuel/Theorem.lean
+
+    - comparator_config: ComparatorChallenges/PadicSchanuel.json
+      declaration: OAI.NumberTheory.Transcendence.PadicSchanuel.finrank_span_discrepancy
+      file: OAI/NumberTheory/Transcendence/PadicSchanuel/Theorem.lean
+
     - comparator_config: ComparatorChallenges/PartitionPrinciple.json
       declaration: OAI.PartitionPilot.Forcing.TransitiveGround.exists_model_partitionPrinciple_without_choice
       file: OAI/SetTheory/PartitionPrinciple/Models/Separation.lean
@@ -1461,6 +1900,14 @@ status:
     - comparator_config: ComparatorChallenges/PettyProjectionVolume.json
       declaration: OAI.PettyProjection.petty_projection_volume
       file: OAI/Geometry/ProjectionBodies/Main.lean
+
+    - comparator_config: ComparatorChallenges/PiPolynomialApproximation.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.polynomial_approximation
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/PiApproximation.lean
+
+    - comparator_config: ComparatorChallenges/PiPolynomialApproximation.json
+      declaration: OAI.NumberTheory.Transcendence.CurvePeriods.PiApproximation.simultaneous_approximation
+      file: OAI/NumberTheory/Transcendence/CurvePeriods/PiApproximation.lean
 
     - comparator_config: ComparatorChallenges/PinchedKahler.json
       declaration: OAI.PinchedHartogs.main_theorem
@@ -1550,6 +1997,26 @@ status:
       declaration: OAI.QAC.parity_lower_bound_polynomial_size
       file: OAI/InformationTheory/QuantumCircuit/Main.lean
 
+    - comparator_config: ComparatorChallenges/RiemannZetaValues.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_seven
+      file: OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean
+
+    - comparator_config: ComparatorChallenges/RiemannZetaValues.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_nine
+      file: OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean
+
+    - comparator_config: ComparatorChallenges/RiemannZetaValues.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_eleven
+      file: OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean
+
+    - comparator_config: ComparatorChallenges/RiemannZetaValues.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.irrational_odd
+      file: OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean
+
+    - comparator_config: ComparatorChallenges/RiemannZetaValues.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.RiemannZetaValues.transcendental_three
+      file: OAI/NumberTheory/Transcendence/MixedTate/RiemannZetaValues.lean
+
     - comparator_config: ComparatorChallenges/RieszQuantitative.json
       declaration: OAI.RieszRectifiability.quantitative_higher_codimension_riesz_rectifiability
       file: OAI/Analysis/RieszRectifiability/Uniformity/Rectifiability.lean
@@ -1566,6 +2033,18 @@ status:
       declaration: OAI.Saxl.saxl_conjecture
       file: OAI/RepresentationTheory/Saxl/Main.lean
 
+    - comparator_config: ComparatorChallenges/Schanuel.json
+      declaration: OAI.NumberTheory.Transcendence.schanuel
+      file: OAI/NumberTheory/Transcendence/Schanuel.lean
+
+    - comparator_config: ComparatorChallenges/SchanuelDiscrepancies.json
+      declaration: OAI.NumberTheory.Transcendence.Schanuel.finrank_span_discrepancy
+      file: OAI/NumberTheory/Transcendence/Schanuel/Discrepancy.lean
+
+    - comparator_config: ComparatorChallenges/SchanuelDiscrepancies.json
+      declaration: OAI.NumberTheory.Transcendence.Schanuel.exists_derivation_discrepancy_eq
+      file: OAI/NumberTheory/Transcendence/Schanuel/Discrepancy.lean
+
     - comparator_config: ComparatorChallenges/SecondKahnKalai.json
       declaration: OAI.LeanBlast.SecondKahnKalai.secondKahnKalaiBounds
       file: OAI/Combinatorics/GraphThreshold/Main.lean
@@ -1581,6 +2060,10 @@ status:
     - comparator_config: ComparatorChallenges/SeymourSecondNeighborhood.json
       declaration: OAI.SeymourSecondNeighborhood.exists_goodVertex
       file: OAI/Combinatorics/SecondNeighborhood/Main.lean
+
+    - comparator_config: ComparatorChallenges/SharpHigherABC.json
+      declaration: OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc
+      file: OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean
 
     - comparator_config: ComparatorChallenges/SiegelZeros.json
       declaration: OAI.SiegelZeros.WeightedTorusJets.exists_absolute_real_zero_gap
@@ -1605,6 +2088,14 @@ status:
     - comparator_config: ComparatorChallenges/SingletonLoopMatching.json
       declaration: OAI.LoopMatching.fullEndpoint
       file: OAI/Computability/LoopMatching/Main.lean
+
+    - comparator_config: ComparatorChallenges/SmoothPoincare.json
+      declaration: OAI.Geometry.SmoothPoincare.smooth_dimension_four_false
+      file: OAI/Geometry/SmoothPoincare.lean
+
+    - comparator_config: ComparatorChallenges/SmoothPoincareClearing.json
+      declaration: OAI.Geometry.SmoothPoincareClearing.smooth_dimension_four_false
+      file: OAI/Geometry/SmoothPoincareClearing.lean
 
     - comparator_config: ComparatorChallenges/SmoothYau.json
       declaration: OAI.YauCounterexamples.sphere_three
@@ -1634,6 +2125,10 @@ status:
       declaration: OAI.StructuralCrouzeixReference.challenge
       file: OAI/Analysis/StructuralCrouzeix/Endpoint.lean
 
+    - comparator_config: ComparatorChallenges/SubexponentialSAT.json
+      declaration: OAI.Algorithms.SubexponentialSAT.SqrtLogSpace.exact_count_and_sat
+      file: OAI/Algorithms/SubexponentialSAT/SqrtLogSpace/Final.lean
+
     - comparator_config: ComparatorChallenges/SubpolynomialLp.json
       declaration: OAI.SubpolynomialLp.source_main
       file: OAI/Analysis/LpDimension/Main.lean
@@ -1641,6 +2136,10 @@ status:
     - comparator_config: ComparatorChallenges/SubsphereCurrent.json
       declaration: OAI.SubsphereCurrent.full_current_main_scope
       file: OAI/Probability/Subsphere/Main.lean
+
+    - comparator_config: ComparatorChallenges/Sunflower.json
+      declaration: OAI.Combinatorics.Sunflower.erdosRadoSunflower
+      file: OAI/Combinatorics/Sunflower/FixedBase.lean
 
     - comparator_config: ComparatorChallenges/Superstring.json
       declaration: OAI.Superstring.main
@@ -1714,9 +2213,25 @@ status:
       declaration: OAI.TraceConeClassification.closed_ideal_weight_exists
       file: OAI/Analysis/TraceCone/FiniteIdeal.lean
 
+    - comparator_config: ComparatorChallenges/TranscendentalExpExp.json
+      declaration: OAI.NumberTheory.Transcendence.Exponential.exp_exp_transcendental
+      file: OAI/NumberTheory/Transcendence/Exponential/Powers.lean
+
     - comparator_config: ComparatorChallenges/TriangularHilbert.json
       declaration: OAI.TriangularHilbert.main_estimate
       file: OAI/Analysis/TriangularHilbert/Main.lean
+
+    - comparator_config: ComparatorChallenges/TruncatedVojta.json
+      declaration: OAI.NumberTheory.Vojta.truncated_height_inequality
+      file: OAI/NumberTheory/Vojta/Main.lean
+
+    - comparator_config: ComparatorChallenges/TruncatedVojta.json
+      declaration: OAI.NumberTheory.Vojta.height_bound_on_open
+      file: OAI/NumberTheory/Vojta/Main.lean
+
+    - comparator_config: ComparatorChallenges/TruncatedVojta.json
+      declaration: OAI.NumberTheory.Vojta.strong_bombieri_lang
+      file: OAI/NumberTheory/Vojta/Main.lean
 
     - comparator_config: ComparatorChallenges/TwoWayComplementation.json
       declaration: OAI.TwoWayComplementation.complementation_lower_bound_finite
@@ -1725,6 +2240,10 @@ status:
     - comparator_config: ComparatorChallenges/TwoWayDeterminization.json
       declaration: OAI.TwoWayComplementation.explicit_family_main
       file: OAI/Combinatorics/TwoWayAutomata/ExplicitFamily.lean
+
+    - comparator_config: ComparatorChallenges/UnboundedVojta.json
+      declaration: OAI.NumberTheory.Vojta.Unbounded.relative_truncated_height_inequality
+      file: OAI/NumberTheory/Vojta/Unbounded/RelativeTruncatedHeight.lean
 
     - comparator_config: ComparatorChallenges/UniformFourier.json
       declaration: OAI.PowerSaving.transform_main
@@ -1750,6 +2269,10 @@ status:
       declaration: OAI.UniversalFInfinity.universal_group_of_type_FInfinity
       file: OAI/GroupTheory/UniversalGroup/Main.lean
 
+    - comparator_config: ComparatorChallenges/VPVNP.json
+      declaration: OAI.Computability.VPVNP.Standalone.vp_ne_vnp
+      file: OAI/Computability/VPVNP/ClassSeparation.lean
+
     - comparator_config: ComparatorChallenges/VertexCover.json
       declaration: OAI.VertexCover.every_fixed_factor_below_two
       file: OAI/Computability/VertexCover/Main.lean
@@ -1766,9 +2289,17 @@ status:
       declaration: OAI.WeakMTWGlobalSupport.current_main_convexity
       file: OAI/Geometry/WeakMTW/Convexity.lean
 
+    - comparator_config: ComparatorChallenges/YamabeFamily.json
+      declaration: OAI.Yamabe.family
+      file: OAI/Yamabe/Family.lean
+
     - comparator_config: ComparatorChallenges/YauCounterexample.json
       declaration: OAI.Yau.Target.yau_nodal_set_upper_bound_counterexample
       file: OAI/Geometry/NodalSets/Main.lean
+
+    - comparator_config: ComparatorChallenges/ZagierMZV.json
+      declaration: OAI.NumberTheory.Transcendence.MixedTate.ZagierMZV.zagier_conjecture
+      file: OAI/NumberTheory/Transcendence/MixedTate/ZagierMZV.lean
 
 automation:
   methods:

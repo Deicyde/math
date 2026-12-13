@@ -5,6 +5,7 @@
     "OAI.Problem358.one_third_stability",
     "OAI.Problem358.one_third_exponent_is_sharp"
   ],
+  "definition_names": [],
   "permitted_axioms": [
     "propext",
     "Quot.sound",

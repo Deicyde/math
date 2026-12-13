@@ -4,8 +4,7 @@
   "theorem_names": [
     "OAI.DefocusingNLS.stable_blowup",
     "OAI.DefocusingNLS.gaussian_blowup",
-    "OAI.DefocusingNLS.gaussian_not_almost_sure_global",
-    "OAI.DefocusingNLS.sobolevProduct_memℓp"
+    "OAI.DefocusingNLS.gaussian_not_almost_sure_global"
   ],
   "definition_names": [],
   "permitted_axioms": [
