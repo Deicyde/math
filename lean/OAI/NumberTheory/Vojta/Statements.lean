@@ -19,6 +19,7 @@ public import Mathlib.RingTheory.Length
 public import Mathlib.RingTheory.DedekindDomain.AdicValuation
 public import Mathlib.RingTheory.DedekindDomain.SInteger
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Truncated Vojta inequalities and strong Bombieri–Lang
@@ -34,6 +35,9 @@ open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Filter NumberField
 open scoped Classical nonZeroDivisors TensorProduct
 
 namespace OAI.NumberTheory.Vojta
+
+-- Preserve the previous local-ring instance selection outside `IsOrder`.
+attribute [local instance 0] HenselianLocalRing.toIsLocalRing
 
 variable {X Y : Scheme.{0}} {k : Type} [Field k]
 
@@ -261,6 +265,7 @@ def restrictSection (m : Model π L) {U : m.Y.Opens} (s : Γ(m.ext, U)) :
 def Extends (m : Model π L) (x : Pt π F) (w : Primes F) (y : sp (Ov w) ⟶ m.Y) : Prop :=
   spMap (Ov w).subtype ≫ y = spMap (algebraMap F (Kv w)) ≫ x.val ≫ m.j
 
+attribute [local instance high] HenselianLocalRing.toIsLocalRing in
 /-- Order of a nonzero fibre vector in the model lattice: for any local
 frame at the reduction (its value generates the lattice), the vector divided
 by that value has the given order. Valuation multiplicative, exp(−1)

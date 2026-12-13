@@ -41,6 +41,7 @@ public theorem geometric_and_arithmetic_setup : Setup where
 attribute [local instance high] CategoryTheory.CategoryStruct.toQuiver
 attribute [local instance] FieldOfDefinition.num
 
+attribute [local instance high] ValuationRing.isLocalRing EuclideanDomain.toNontrivial in
 /-- Theorem A. The truncated Vojta bound in bounded degree holds off a proper closed set. -/
 public theorem truncated_height_inequality :
   ∀ {K : Type} [Field K] [NumberField K]
@@ -64,6 +65,7 @@ public theorem truncated_height_inequality :
   rw [(fieldOfDefinition_subsingleton x).elim P (field x), count_eq]
   exact hc (points x)
 
+attribute [local instance high] ValuationRing.isLocalRing EuclideanDomain.toNontrivial in
 /-- Theorem B. Every positive slope below the geometric threshold gives a height bound
 on the complement of the exceptional locus. -/
 public theorem height_bound_on_open :

@@ -2,6 +2,7 @@ module
 
 public import OAI.NumberTheory.Vojta.Unbounded.Four.AlgebraicClosure
 public import Mathlib.Data.Finsupp.Order
+import Mathlib.RingTheory.SimpleRing.Principal
 
 /-!
 # Function fields of curves
@@ -86,6 +87,7 @@ def poles (x : F) : Divisor F := (-divs x) ⊔ 0
 /-- Map degree (pole degree). -/
 def fdeg (x : F) : ℕ := (deg (poles x)).toNat
 
+attribute [local instance high] IsDomain.of_isSimpleRing in
 /-- Riemann space. -/
 def space (D : Divisor F) : Submodule K F where
   carrier := {x | x = 0 ∨ ∀ P, -D P ≤ P.ord x}

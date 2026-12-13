@@ -2,6 +2,7 @@ module
 
 public import OAI.NumberTheory.Transcendence.Eff.Coefficients
 public import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.Analysis.CStarAlgebra.Classes
 
 /-!
 # Code formats for algorithms
@@ -16,7 +17,6 @@ noncomputable section
 namespace OAI.NumberTheory.Transcendence.Effective
 
 attribute [local instance 2000] Effective.realCharZero Effective.algebraicFieldSubsemiring
-  Effective.realAlgebraicFieldSubsemiring
 
 open scoped Classical
 
@@ -53,11 +53,19 @@ theorem I_mem_qbar : Complex.I ∈ qbar := by
     simpa using congrArg (eval (0 : ℚ)) h
   · simp
 
+attribute [local instance high] CommCStarAlgebra.toNormedCommRing in
+open Polynomial in
 def mkAlgComplex (x y : algebraicClosure ℚ ℝ) : qbar :=
   ⟨⟨x, y⟩, by
     have h (z : algebraicClosure ℚ ℝ) : ((z : ℝ) : ℂ) ∈ qbar :=
       mem_algebraicClosure_iff.mpr
         ((mem_algebraicClosure_iff.mp z.property).isIntegral.map Complex.ofRealAm).isAlgebraic
+    have I_mem_qbar : Complex.I ∈ qbar := by
+      apply mem_algebraicClosure_iff.mpr
+      refine ⟨X ^ 2 + 1, ?_, ?_⟩
+      · intro h
+        simpa using congrArg (eval (0 : ℚ)) h
+      · simp
     rw [Complex.mk_eq_add_mul_I]
     exact qbar.add_mem (h x) (qbar.mul_mem (h y) I_mem_qbar)⟩
 

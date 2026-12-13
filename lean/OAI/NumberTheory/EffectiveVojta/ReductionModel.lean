@@ -2,6 +2,7 @@ module
 
 public import OAI.NumberTheory.EffectiveVojta.AffinePatch
 public import OAI.NumberTheory.Vojta.Geometry.Counting.Discriminant
+public import Mathlib.RingTheory.Henselian
 
 /-!
 # Contact data: model option

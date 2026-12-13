@@ -3,6 +3,7 @@ module
 public import OAI.NumberTheory.Vojta.Unbounded.Four.Plane.PlaneCurve
 public import Mathlib.RingTheory.Localization.FractionRing
 import Mathlib.RingTheory.Polynomial.UniqueFactorization
+import Mathlib.RingTheory.SimpleRing.Principal
 
 /-!
 # Function field of a plane curve
@@ -17,6 +18,7 @@ variable (s : Curve)
 
 @[expose] def ideal : Ideal Poly := Ideal.span {s.poly}
 
+attribute [local instance high] IsDomain.of_isSimpleRing in
 instance : s.ideal.IsPrime := by
   let _ : IsPrincipalIdealRing K := DivisionSemiring.isPrincipalIdealRing K
   exact (Ideal.span_singleton_prime s.valid.irr.ne_zero).mpr s.valid.irr.prime

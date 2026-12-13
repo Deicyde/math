@@ -3,6 +3,9 @@ module
 public import OAI.NumberTheory.Vojta.FixedRank.Statements
 public import OAI.NumberTheory.Transcendence.Geo.Point.Basic
 public import OAI.NumberTheory.Transcendence.Arith.AlgHeight.Defs
+public import Mathlib.RingTheory.Henselian
+public import Mathlib.RingTheory.RegularLocalRing.Defs
+public import Mathlib.RingTheory.SimpleRing.Principal
 
 /-!
 # Heights from generating sections
@@ -61,6 +64,7 @@ algebraic fields. -/
 def coordHeight (vs : List F) : ℝ :=
   OAI.NumberTheory.Transcendence.Arith.projectiveHeight vs.get
 
+attribute [local instance high] IsLocalRing.toNontrivial in
 /-- Absolute logarithmic projective height, using a choice of coordinates.
 For algebraic fields only. -/
 def Generator.height (G : Generator Y) (y : Y.pt F) : ℝ :=

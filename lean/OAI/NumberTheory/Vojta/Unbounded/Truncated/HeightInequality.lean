@@ -10,6 +10,7 @@ open OAI.NumberTheory.Vojta AlgebraicGeometry CategoryTheory
 
 namespace OAI.NumberTheory.Vojta.Unbounded
 
+attribute [local instance high] ValuationRing.isLocalRing in
 /-- FK(P), inside E. -/
 def pointField {X : Scheme.{0}} {E : Type} [Field E]
     (F : Type) [Field F] [Algebra F E] (P : sp E ⟶ X) : IntermediateField F E :=
